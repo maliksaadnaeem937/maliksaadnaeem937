@@ -1,205 +1,58 @@
-# Malik Saad Naeem
+# Hi, I’m Malik Saad Naeem 👋
 
-**Full-Stack AI Engineer | AI Systems Developer | Backend Engineer**
+I’m a **full-stack AI engineer**. I build web applications with Python, FastAPI, React, and Next.js. I use LangGraph to coordinate AI agents for code review and web research.
 
-I build AI-powered applications and full-stack systems by combining modern web technologies, backend engineering, Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and multi-agent architectures. My work focuses on developing practical AI systems, intelligent research pipelines, and scalable backend services.
+I’m open to **AI, backend, and full-stack engineering roles**.
 
----
+[Email me](mailto:maliksaadnaeem937@gmail.com) · [LinkedIn](https://www.linkedin.com/in/malik-saad-naeem-a84060264) · [Portfolio](https://malik-saad-naeem-portfolio.vercel.app) · [All repositories](https://github.com/maliksaadnaeem937?tab=repositories)
 
-## 🎓 Education
+## Featured projects
 
-**BS Computer Science**  
-Institute of Space Technology (IST)  
-2023 – 2026
+### Autonomous Cyber Defense via Agentic Digital Twin
 
----
+**Final-year project** · *Confidential repository*
 
-## 💼 Professional Experience
+A login request can look routine on its own and unusual after dozens of similar attempts. My team and I built a digital twin to study patterns like this in a controlled lab. It analyzes simulated web traffic and summarizes unusual activity in a report.
 
-### Software Engineering Intern
+### [Kahuta Community Portal](https://kahuta-community.vercel.app/)
 
-**Seeq Studio | Remote**  
-*May 2026 – July 2026*
+I built a local guide to Kahuta, Pakistan, where visitors can find businesses, read local news, and explore places like Panjpeer Rocks. Members can review places and join discussions. Editors can publish listings and moderate contributions.
 
-- Developed LLM-powered applications and AI-assisted workflows using Python and backend technologies.
-- Integrated Large Language Models into backend services through REST APIs.
-- Contributed to AI application development, backend implementation, and software integration.
-- Worked with Django and modern software engineering practices to build functional application features.
+`Next.js` `TypeScript` `FastAPI` `PostgreSQL`
 
-### Web Development Intern
+### [AI Pull Request Reviewer](https://github.com/maliksaadnaeem937/ai-pr-reviewer)
 
-**Texinity Technologies**  
-*July 2025 – August 2025*
+My reviewer reads the pull request title and commit messages to understand the purpose of a change. It checks the files in parallel and posts one GitHub comment summarizing its findings.
 
-- Developed full-stack web applications using React.js, Next.js, Node.js, Express.js, and MongoDB.
-- Designed and implemented REST APIs and JWT-based authentication.
-- Built HRMS modules and employee management features.
-- Implemented frontend state management using Redux Toolkit.
-- Used Git and GitHub for version control and collaborative development.
-- Received a Best Intern certificate.
+`FastAPI` `LangGraph` `Gemini` `GitHub MCP`
 
----
+### [Deep Search · Multi-agent research notebook](https://colab.research.google.com/drive/1K3Og7hw5df2ALTqpP1yFEA9MM-Zp0X1a?usp=sharing)
 
-## 🛠️ Technical Skills
+You can edit the research plan before the agents search the web. Once you approve it, they combine keyword and semantic search, rerank the results, and draft a report from the most relevant passages.
 
-| Category | Technologies |
-|---|---|
-| AI Engineering | LLM Applications, RAG, Agentic AI, Multi-Agent Systems, Prompt Engineering |
-| LLM Frameworks | LangChain, LangGraph, Groq API, Ollama |
-| Retrieval & Search | ChromaDB, FAISS, BM25, Cohere Rerank, Semantic Search |
-| Machine Learning & Deep Learning | PyTorch, CLIP, Transformer Architecture, Self-Attention |
-| Frontend Development | React.js, Next.js, JavaScript, HTML5, CSS3, Redux Toolkit |
-| Backend Development | Python, FastAPI, Django, Node.js, Express.js, REST APIs |
-| Databases | MongoDB, Firebase, SQL |
-| Authentication | JWT, Firebase Authentication, OTP Verification |
-| Infrastructure & Tools | Docker, Docker Compose, RabbitMQ, Git, GitHub, Postman |
-| AI Engineering Practices | Hybrid Retrieval, Structured Outputs, Semantic Chunking, Asynchronous Workflows |
+`LangGraph` `RAG` `BM25` `ChromaDB` `Cohere Rerank` `Groq`
 
----
+### [SpecimenSafe](https://github.com/maliksaadnaeem937/Aspire-Hackathon) · [Watch the demo](https://cdn.jsdelivr.net/gh/maliksaadnaeem937/Aspire-Hackathon@707d59df0a0f67053a4cc61e7ad389548e9a6ca8/SpecimenSafe-Final.mp4)
 
-# 🚀 Featured Projects
+At the Rawalpindi Institute of Cardiology, our team saw staff label blood tubes by hand. For the Aspire Hackathon, we built a prototype that prints tube labels from a patient’s existing barcode and flags mismatches before dispatch.
 
-## 1. Deep Search Multi-Agent v3
+`Next.js` `TypeScript` `FastAPI` `Docker`
 
-**Python | LangGraph | LangChain | RAG | ChromaDB | BM25 | Cohere Rerank | Groq**
+## More projects
 
-An asynchronous multi-agent research system that automates the end-to-end research process, from planning and web discovery to content extraction, retrieval, and report generation.
+| Project | What you can do |
+| --- | --- |
+| [Video Search](https://github.com/maliksaadnaeem937/chat-with-videos) | Describe a scene and find matching frames and timestamps using BLIP captions and FAISS. |
+| [Tiny-GPT](https://github.com/maliksaadnaeem937/Tiny-GPT) | Train a small transformer in PyTorch and see how it predicts the next word. |
+| [Adaptive Video Streaming](https://github.com/maliksaadnaeem937/Adaptive-Bit-Rate-Streaming) | Upload a video and let background workers use RabbitMQ and FFmpeg to produce HLS streams at multiple quality levels. |
+| [File Sharing](https://github.com/maliksaadnaeem937/Information-Security-Project-File-Sharing) | Share encrypted files, assign permissions per file, and review an activity log. |
+| [Ollama Chat](https://github.com/maliksaadnaeem937/ChatbotUsingOllama) | Chat with a local language model and pick up past conversations stored in MongoDB. |
+| [Next.js Blog](https://github.com/maliksaadnaeem937/NextJs) | Write and edit posts with rich text and image uploads. |
 
-### Key Features
+## Experience & education
 
-- **Multi-Agent Orchestration:** Uses LangGraph state graphs to coordinate research planning, URL discovery, web scraping, content validation, and report generation.
-- **Human-in-the-Loop Planning:** Enables users to review, edit, and approve research plans before execution.
-- **Automated Web Research:** Uses Crawl4AI and DuckDuckGo Search to retrieve and process relevant web content.
-- **Hybrid Retrieval:** Combines BM25 keyword search with ChromaDB vector search using `BAAI/bge-small-en-v1.5` embeddings.
-- **Context Reranking:** Integrates Cohere Rerank (`rerank-v3.5`) to improve the relevance of retrieved research context.
-- **Structured Generation:** Uses Groq with `llama-3.3-70b-versatile` and Pydantic-based structured outputs to generate organized research reports.
-
-**Project Link:** [Google Colab — Deep Search Multi-Agent v3](https://colab.research.google.com/drive/1K3Og7hw5df2ALTqpP1yFEA9MM-Zp0X1a?usp=sharing)
-
----
-
-## 2. Tiny-GPT
-
-**Python | PyTorch | Transformer Architecture | Self-Attention**
-
-A compact GPT-style language model implemented from scratch in PyTorch to explore transformer architecture and next-token text generation.
-
-### Key Features
-
-- **Token and Position Embeddings:** Represents input tokens and their positions within a sequence.
-- **Causal Self-Attention:** Implements masked attention to prevent the model from accessing future tokens.
-- **Multi-Head Attention:** Processes contextual relationships through multiple attention heads.
-- **Transformer Components:** Includes feed-forward networks, residual connections, and layer normalization.
-- **Next-Token Prediction:** Trains on a small, handcrafted text corpus to predict subsequent tokens.
-- **Text Generation:** Generates text autoregressively by sampling predicted next tokens.
-
-**GitHub:** [Tiny-GPT](https://github.com/maliksaadnaeem937/Tiny-GPT)
-
-*An educational implementation designed to demonstrate the core components of a GPT-style transformer. Due to the small training corpus, generated text is experimental.*
-
----
-
-## 3. Chat with Videos — AI Video Q&A
-
-**React.js | Node.js | Express.js | MongoDB | Docker | LLMs**
-
-An AI-powered application that enables users to upload videos and ask natural-language questions about their content.
-
-### Key Features
-
-- AI-powered question answering over video content.
-- Context-aware conversations based on video information.
-- Video processing and semantic retrieval workflows.
-- MongoDB-based metadata storage.
-- React frontend with an Express backend.
-- Dockerized application environment.
-
-**GitHub:** [Chat with Videos](https://github.com/maliksaadnaeem937/chat-with-videos)
-
----
-
-## 4. Adaptive Bit Rate Streaming Platform
-
-**Node.js | Express.js | MongoDB | RabbitMQ | FFmpeg | Docker**
-
-A containerized video-processing platform that handles video uploads, asynchronous processing, and adaptive HTTP Live Streaming (HLS) generation.
-
-### Key Features
-
-- **Microservices Architecture:** Separates application responsibilities into dedicated services.
-- **Asynchronous Processing:** Uses RabbitMQ workers to process video jobs through a message queue.
-- **Video Transcoding:** Uses FFmpeg to process uploaded videos.
-- **Adaptive Streaming:** Generates HLS streams for adaptive bitrate playback.
-- **Metadata Management:** Stores video-related metadata in MongoDB.
-- **Containerized Deployment:** Uses Docker Compose to manage application services.
-
-**GitHub:** [Adaptive Bit Rate Streaming](https://github.com/maliksaadnaeem937/Adaptive-Bit-Rate-Streaming)
-
----
-
-## 5. AI Chatbot Using Ollama
-
-**React.js | Node.js | MongoDB | Firebase | Redux Toolkit | Ollama**
-
-An LLM-powered conversational application with persistent chat history, authentication, and a modern web interface.
-
-### Key Features
-
-- Integrates locally hosted language models through Ollama.
-- Maintains persistent conversations using MongoDB.
-- Implements Firebase Authentication.
-- Uses Redux Toolkit for frontend state management.
-- Provides an interactive interface for AI-powered conversations.
-
-**GitHub:** [AI Chatbot Using Ollama](https://github.com/maliksaadnaeem937/ChatbotUsingOllama)
-
----
-
-## 6. Next.js Blog Platform
-
-**Next.js | Node.js | Express.js | MongoDB | JWT**
-
-A full-stack blogging platform that provides authenticated content creation, editing, and management.
-
-### Key Features
-
-- JWT-based authentication.
-- OTP verification.
-- Create, read, update, and delete (CRUD) operations.
-- Rich-text blogging functionality.
-- Image upload support.
-- Full-stack integration between frontend, backend, and database.
-
-**GitHub:** [Next.js Blog Platform](https://github.com/maliksaadnaeem937/NextJs)
-
----
-
-## 📊 Areas of Focus
-
-- Full-Stack AI Application Development
-- Agentic AI and Multi-Agent Systems
-- Retrieval-Augmented Generation (RAG)
-- LLM Integration and Application Engineering
-- Semantic Search and Hybrid Retrieval
-- Transformer Architecture and PyTorch
-- Backend API Development
-- Asynchronous Processing and Microservices
-- AI-Powered Developer Tools and Applications
-
----
-
-## 📫 Connect With Me
-
-- **LinkedIn:** [Malik Saad Naeem](https://www.linkedin.com/in/malik-saad-naeem-a84060264)
-- **GitHub:** [maliksaadnaeem937](https://github.com/maliksaadnaeem937)
-- **Email:** [maliksaadnaeem937@gmail.com](mailto:maliksaadnaeem937@gmail.com)
-
----
-
-## 💼 Professional Summary
-
-Full-Stack AI Engineer with hands-on experience developing AI-powered applications, LLM integrations, multi-agent research pipelines, and full-stack web systems. Experienced in Python, PyTorch, LangChain, LangGraph, RAG, semantic retrieval, FastAPI, React.js, Next.js, Node.js, and MongoDB.
-
-Focused on engineering practical AI applications that combine intelligent information retrieval, LLM-based reasoning, reliable backend services, and modern web interfaces.
-
-**Open to opportunities in Full-Stack AI Engineering, AI Engineering, LLM Application Development, Backend Engineering, and MERN Stack Development.**
+- **Software Engineering Intern, Seeq Studio** · Remote · May–July 2026<br>
+  Integrated language models into Python backend services through REST APIs and built features in Django.
+- **Web Development Intern, Texinity Technologies** · July–August 2025<br>
+  Built employee management features with React, Node.js, and MongoDB. Received the Best Intern certificate.
+- **BS Computer Science, Institute of Space Technology** · 2023–2026
