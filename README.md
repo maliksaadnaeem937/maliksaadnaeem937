@@ -26,7 +26,7 @@ My reviewer reads the pull request title and commit messages to understand the p
 
 `FastAPI` `LangGraph` `Gemini` `GitHub MCP`
 
-### [Deep Search · Multi-agent research notebook](https://colab.research.google.com/drive/1K3Og7hw5df2ALTqpP1yFEA9MM-Zp0X1a?usp=sharing)
+### [Research Agent](https://github.com/maliksaadnaeem937/research-agent)
 
 You can edit the research plan before the agents search the web. Once you approve it, they combine keyword and semantic search, rerank the results, and draft a report from the most relevant passages.
 
