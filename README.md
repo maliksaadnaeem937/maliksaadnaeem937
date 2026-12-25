@@ -4,39 +4,47 @@ I’m a **full-stack AI engineer**. I build web applications with Python, FastAP
 
 I’m open to **AI, backend, and full-stack engineering roles**.
 
-[Email me](mailto:maliksaadnaeem937@gmail.com) · [LinkedIn](https://www.linkedin.com/in/malik-saad-naeem-a84060264) · [Portfolio](https://malik-saad-naeem-portfolio.vercel.app) · [All repositories](https://github.com/maliksaadnaeem937?tab=repositories)
+[Email me](mailto:maliksaadnaeem937@gmail.com) · [LinkedIn](https://www.linkedin.com/in/malik-saad-naeem-a84060264) · [Portfolio](https://malik-dev-folio.vercel.app) · [All repositories](https://github.com/maliksaadnaeem937?tab=repositories)
 
 ## Featured projects
+
+### [Kahuta Community Portal](https://kahuta-community.vercel.app/)
+
+Find local businesses, places and news in Kahuta. Members can review listings and join discussions. Editors can publish and moderate contributions.
+
+`Next.js` `TypeScript` `FastAPI` `PostgreSQL`
+
+[![Kahuta Community Portal](projects/kahuta.png)](https://kahuta-community.vercel.app/)
+
+### [AI Pull Request Reviewer](https://github.com/maliksaadnaeem937/ai-pr-reviewer)
+
+Review changed files in parallel and combine findings into one GitHub comment. A local preview separates reviewed files from missing patches and unreadable responses.
+
+`Python` `FastAPI` `LangGraph` `Gemini` `GitHub MCP`
+
+[![AI Pull Request Reviewer](projects/review.png)](https://github.com/maliksaadnaeem937/ai-pr-reviewer)
+
+### [Research Agent](https://github.com/maliksaadnaeem937/research-agent)
+
+Revise a plan before the agent searches the web. Inspect the passages behind numbered citations and export the report as Markdown or the evidence as JSON.
+
+`LangGraph` `Gemini` `Groq` `BM25` `Cohere`
+
+[![Research Agent](projects/research.png)](https://github.com/maliksaadnaeem937/research-agent)
+
+### [SpecimenSafe](https://github.com/maliksaadnaeem937/Aspire-Hackathon) · [Watch the demo](https://cdn.jsdelivr.net/gh/maliksaadnaeem937/Aspire-Hackathon@707d59df0a0f67053a4cc61e7ad389548e9a6ca8/SpecimenSafe-Final.mp4)
+
+Our hackathon team built a prototype for matching specimen labels to patient barcodes and flagging mismatches before dispatch. The demonstration uses fictional records.
+
+`Next.js` `TypeScript` `FastAPI` `Docker`
+
+[![SpecimenSafe](projects/specimen.png)](https://github.com/maliksaadnaeem937/Aspire-Hackathon)
 
 ### Autonomous Cyber Defense via Agentic Digital Twin
 
 **Final-year project** · *Confidential repository*
 
-A login request can look routine on its own and unusual after dozens of similar attempts. My team and I built a digital twin to study patterns like this in a controlled lab. It analyzes simulated web traffic and summarizes unusual activity in a report.
-
-### [Kahuta Community Portal](https://kahuta-community.vercel.app/)
-
-I built a local guide to Kahuta, Pakistan, where visitors can find businesses, read local news, and explore places like Panjpeer Rocks. Members can review places and join discussions. Editors can publish listings and moderate contributions.
-
-`Next.js` `TypeScript` `FastAPI` `PostgreSQL`
-
-### [AI Pull Request Reviewer](https://github.com/maliksaadnaeem937/ai-pr-reviewer)
-
-My reviewer reads the pull request title and commit messages to understand the purpose of a change. It checks the files in parallel and posts one GitHub comment summarizing its findings.
-
-`FastAPI` `LangGraph` `Gemini` `GitHub MCP`
-
-### [Research Agent](https://github.com/maliksaadnaeem937/research-agent)
-
-You can edit the research plan before the agents search the web. Once you approve it, they combine keyword and semantic search, rerank the results, and draft a report from the most relevant passages.
-
-`LangGraph` `RAG` `BM25` `ChromaDB` `Cohere Rerank` `Groq`
-
-### [SpecimenSafe](https://github.com/maliksaadnaeem937/Aspire-Hackathon) · [Watch the demo](https://cdn.jsdelivr.net/gh/maliksaadnaeem937/Aspire-Hackathon@707d59df0a0f67053a4cc61e7ad389548e9a6ca8/SpecimenSafe-Final.mp4)
-
-At the Rawalpindi Institute of Cardiology, our team saw staff label blood tubes by hand. For the Aspire Hackathon, we built a prototype that prints tube labels from a patient’s existing barcode and flags mismatches before dispatch.
-
-`Next.js` `TypeScript` `FastAPI` `Docker`
+For my final-year project, my team and I built a digital twin to analyze simulated web traffic in a controlled lab and summarize unusual patterns in a report.
 
 ## More projects
 
@@ -55,4 +63,4 @@ At the Rawalpindi Institute of Cardiology, our team saw staff label blood tubes 
   Integrated language models into Python backend services through REST APIs and built features in Django.
 - **Web Development Intern, Texinity Technologies** · July–August 2025<br>
   Built employee management features with React, Node.js, and MongoDB. Received the Best Intern certificate.
-- **BS Computer Science, Institute of Space Technology** · 2023–2026
+- **BS Computer Science, Institute of Space Technology** · 2023–January 2027
