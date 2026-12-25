@@ -48,14 +48,14 @@ For my final-year project, my team and I built a digital twin to analyze simulat
 
 ## More projects
 
-| Project | What you can do |
+| Preview | Project |
 | --- | --- |
-| [Video Search](https://github.com/maliksaadnaeem937/chat-with-videos) | Describe a scene and find matching frames and timestamps using BLIP captions and FAISS. |
-| [Tiny-GPT](https://github.com/maliksaadnaeem937/Tiny-GPT) | Train a small transformer in PyTorch and see how it predicts the next word. |
-| [Adaptive Video Streaming](https://github.com/maliksaadnaeem937/Adaptive-Bit-Rate-Streaming) | Upload a video and let background workers use RabbitMQ and FFmpeg to produce HLS streams at multiple quality levels. |
-| [File Sharing](https://github.com/maliksaadnaeem937/Information-Security-Project-File-Sharing) | Share encrypted files, assign permissions per file, and review an activity log. |
-| [Ollama Chat](https://github.com/maliksaadnaeem937/ChatbotUsingOllama) | Chat with a local language model and pick up past conversations stored in MongoDB. |
-| [Next.js Blog](https://github.com/maliksaadnaeem937/NextJs) | Write and edit posts with rich text and image uploads. |
+| <a href="https://github.com/maliksaadnaeem937/chat-with-videos"><img src="projects/video.png" width="330" alt="Chat with Videos"></a> | **[Chat with Videos](https://github.com/maliksaadnaeem937/chat-with-videos)**<br>Find matching scenes with BLIP and FAISS. Export the results, filter captions and jump to a timestamp in a local video.<br><br>Python · Streamlit · FAISS |
+| <a href="https://github.com/maliksaadnaeem937/Tiny-GPT"><img src="projects/tiny.png" width="330" alt="Tiny-GPT"></a> | **[Tiny-GPT](https://github.com/maliksaadnaeem937/Tiny-GPT)**<br>Train a small transformer on a word-level corpus, try a prompt and plot the loss from a reproducible training run.<br><br>Python · PyTorch |
+| <a href="https://github.com/maliksaadnaeem937/Adaptive-Bit-Rate-Streaming"><img src="projects/stream.png" width="330" alt="Adaptive Video Streaming"></a> | **[Adaptive Video Streaming](https://github.com/maliksaadnaeem937/Adaptive-Bit-Rate-Streaming)**<br>Encode video into HLS variants with RabbitMQ and FFmpeg. Inspect the master playlist and estimate which variant fits a connection.<br><br>Node.js · FFmpeg · RabbitMQ |
+| <a href="https://github.com/maliksaadnaeem937/Information-Security-Project-File-Sharing"><img src="projects/files.png" width="330" alt="File Sharing"></a> | **[File Sharing](https://github.com/maliksaadnaeem937/Information-Security-Project-File-Sharing)**<br>Search encrypted files by name and sort by date, size or filename before managing access.<br><br>Next.js · TypeScript |
+| <a href="https://github.com/maliksaadnaeem937/ChatbotUsingOllama"><img src="projects/chat.png" width="330" alt="Ollama Chat"></a> | **[Ollama Chat](https://github.com/maliksaadnaeem937/ChatbotUsingOllama)**<br>Chat with a local language model, search the current conversation and export it as a text file.<br><br>React · Ollama · MongoDB |
+| <a href="https://github.com/maliksaadnaeem937/NextJs"><img src="projects/blog.png" width="330" alt="Next.js Blog"></a> | **[Next.js Blog](https://github.com/maliksaadnaeem937/NextJs)**<br>Write a post, check its length and preview the draft before publishing. Failed saves preserve the draft.<br><br>Next.js · React · MongoDB |
 
 ## Experience & education
 
